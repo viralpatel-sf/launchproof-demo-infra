@@ -1,12 +1,7 @@
-# One section per Terraform workspace. The values below are invented.
+# Links this project to its deal (Sandbox).
 [workspaces.default]
-opportunity_id = "O16633944"
-revenue_id = "ra-fctibmbwtdshy"
+opportunity_id = "O16641278"
+revenue_id = "ra-s6iet75aw7db2"
 customer_account_id = "631259293984"
 deal_owner = "viralpatel-sf"
-
-# Optional
-deal_name = "LaunchProof demo"
-revenue_share_percent = "100"
-# tag_key = "aws-apn-id"
-# tag_value = "a different value, if the tag should not hold the revenue ID"
+deal_name = "S3 test"

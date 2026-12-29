@@ -2,6 +2,7 @@ name: Deploy and request launch
 on:
   push:
     branches: [main]
+    paths: ["infra/**"]
 
 permissions:
   contents: read
@@ -21,6 +22,7 @@ jobs:
     if: vars.LAUNCHPROOF_DEPLOY_ROLE_ARN != ''
     runs-on: ubuntu-24.04
     timeout-minutes: 60
+    # The deploy role in aws-demo trusts this environment, not the branch.
     environment: production
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -46,7 +48,7 @@ jobs:
           terraform show -json > "$RUNNER_TEMP/state.json"
 
       - name: Read the live tags back
-        uses: viralpatel-sf/launchproof/launch@v1
+        uses: viralpatel-sf/launchproof-test/action/launch@2d662f87c5691186a6cf7614f7e95f3be376c940 # main, 2026-12-28
         with:
           command: evidence
           workspace: ${{ env.TF_WORKSPACE }}
@@ -59,7 +61,7 @@ jobs:
           aws-region: us-east-1
 
       - name: Ask for approval
-        uses: viralpatel-sf/launchproof/launch@v1
+        uses: viralpatel-sf/launchproof-test/action/launch@2d662f87c5691186a6cf7614f7e95f3be376c940 # main, 2026-12-28
         with:
           command: request
           workspace: ${{ env.TF_WORKSPACE }}

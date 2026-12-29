@@ -1,7 +1,6 @@
 # Links this project to its deal (Sandbox).
 [workspaces.default]
-opportunity_id = "O16641278"
-revenue_id = "ra-s6iet75aw7db2"
+opportunity_id = "O16641710"
 customer_account_id = "631259293984"
 deal_owner = "viralpatel-sf"
-deal_name = "S3 test"
+deal_name = "Reply test"

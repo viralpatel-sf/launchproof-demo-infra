@@ -7,6 +7,5 @@ deal_owner = "octocat"
 
 # Optional
 deal_name = "Example Corp data platform"
-revenue_share_percent = "100"
 # tag_key = "aws-apn-id"
 # tag_value = "a different value, if the tag should not hold the revenue ID"

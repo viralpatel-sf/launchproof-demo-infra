@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   overview:
-    if: vars.LAUNCHPROOF_PARTNER_ROLE_ARN != ''
+    if: vars.LAUNCHPROOF_STATE_BUCKET != ''
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:

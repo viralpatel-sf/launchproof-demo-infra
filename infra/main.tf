@@ -1,4 +1,4 @@
-# Demo customer project: one private S3 bucket, tagged for the deal.
+# Demo customer project: one private S3 bucket, tagged for the deal O16641278.
 terraform {
   required_version = ">= 1.10"
   required_providers {

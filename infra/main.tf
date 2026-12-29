@@ -21,7 +21,7 @@ provider "aws" {
   default_tags {
     tags = {
       owner        = "data-team"
-      "aws-apn-id" = "ra-s6iet75aw7db2"
+      "aws-apn-id" = "ra-vun72py5hs6ng"
       project      = "example"
     }
   }

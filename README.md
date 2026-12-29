@@ -12,7 +12,7 @@ One private S3 bucket, managed with Terraform.
 | After each PR check | `record.yml` | Add the result to the deal's history |
 | Run by hand | `setup.yml` | Create the revenue ID for a deal that has none |
 | Run by hand | `history.yml` | Show who did what on a deal, and when |
-| Weekdays, or run by hand | `overview.yml` | Build `deals.html`, the list of deals |
+| Weekdays, or run by hand | `report.yml` | Tell the partner's deals overview about this repository |
 
 The tool is [`viralpatel-sf/launchproof-test/action`](https://github.com/viralpatel-sf/launchproof-test/blob/main/action/README.md), pinned to one commit. `.launchproof.toml` links this project to its deal.
 

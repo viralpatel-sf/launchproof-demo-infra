@@ -80,7 +80,7 @@ jobs:
           mask-aws-account-id: true
 
       # Always runs, so that a comment from an earlier commit never goes stale.
-      - uses: viralpatel-sf/launchproof-test/action@2d662f87c5691186a6cf7614f7e95f3be376c940 # main, 2026-12-28
+      - uses: viralpatel-sf/launchproof-test/action@0b2c728485608cd8d6c0e2d2324e08336c2be45d # plain-text-approval
         with:
           no-changes: ${{ steps.changes.outputs.found != 'true' }}
           plan: ${{ runner.temp }}/plan.json

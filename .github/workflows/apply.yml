@@ -48,7 +48,7 @@ jobs:
           terraform show -json > "$RUNNER_TEMP/state.json"
 
       - name: Read the live tags back
-        uses: viralpatel-sf/launchproof-test/action/launch@2d662f87c5691186a6cf7614f7e95f3be376c940 # main, 2026-12-28
+        uses: viralpatel-sf/launchproof-test/action/launch@0b2c728485608cd8d6c0e2d2324e08336c2be45d # plain-text-approval
         with:
           command: evidence
           workspace: ${{ env.TF_WORKSPACE }}
@@ -61,7 +61,7 @@ jobs:
           aws-region: us-east-1
 
       - name: Ask for approval
-        uses: viralpatel-sf/launchproof-test/action/launch@2d662f87c5691186a6cf7614f7e95f3be376c940 # main, 2026-12-28
+        uses: viralpatel-sf/launchproof-test/action/launch@0b2c728485608cd8d6c0e2d2324e08336c2be45d # plain-text-approval
         with:
           command: request
           workspace: ${{ env.TF_WORKSPACE }}

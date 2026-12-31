@@ -26,7 +26,7 @@ jobs:
           role-to-assume: ${{ vars.LAUNCHPROOF_PARTNER_ROLE_ARN }}
           aws-region: us-east-1
 
-      - uses: viralpatel-sf/launchproof-test/action/launch@b1c65e40156146841a8ac9665871a0b7c558b393 # overview-partner-only
+      - uses: viralpatel-sf/launchproof-test/action/launch@c8b21abf14cbc3c8bac327c92c35cd0961d6416d # hardened-tag-check
         with:
           command: report
           state-bucket: ${{ vars.LAUNCHPROOF_STATE_BUCKET }}

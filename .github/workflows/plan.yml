@@ -1,5 +1,8 @@
 name: LaunchProof
-on: pull_request
+on:
+  pull_request:
+    # edited: a change of the target branch must repeat the check
+    types: [opened, synchronize, reopened, edited]
 
 permissions:
   contents: read
@@ -80,7 +83,8 @@ jobs:
           mask-aws-account-id: true
 
       # Always runs, so that a comment from an earlier commit never goes stale.
-      - uses: viralpatel-sf/launchproof-test/action@0b2c728485608cd8d6c0e2d2324e08336c2be45d # plain-text-approval
+      - uses: viralpatel-sf/launchproof-test/action@c8b21abf14cbc3c8bac327c92c35cd0961d6416d # hardened-tag-check
+        if: ${{ !cancelled() && steps.changes.outcome == 'success' }}
         with:
           no-changes: ${{ steps.changes.outputs.found != 'true' }}
           plan: ${{ runner.temp }}/plan.json
